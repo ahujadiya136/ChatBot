@@ -1,9 +1,25 @@
 import streamlit as st
 import pandas as pd
-import numpy as np
 import pickle
 import nltk
 import string
+
+import nltk
+
+try:
+    nltk.data.find("tokenizers/punkt")
+except LookupError:
+    nltk.download("punkt")
+
+try:
+    nltk.data.find("tokenizers/punkt_tab")
+except LookupError:
+    nltk.download("punkt_tab")
+
+try:
+    nltk.data.find("corpora/stopwords")
+except LookupError:
+    nltk.download("stopwords")
 
 from nltk.tokenize import word_tokenize
 from nltk.corpus import stopwords
